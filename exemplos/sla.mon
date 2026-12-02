@@ -1,0 +1,13 @@
+// Calculo de SLA de execucoes de um servico
+inteiro total = 1000;
+inteiro sucesso = 980;
+real sla = sucesso / total * 100;
+
+mostrar "SLA calculado:";
+mostrar sla;
+
+se (sla >= 99) {
+    mostrar "SLA atingido";
+} senao {
+    mostrar "SLA abaixo da meta";
+}
