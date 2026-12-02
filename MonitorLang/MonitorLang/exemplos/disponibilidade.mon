@@ -1,0 +1,12 @@
+inteiro minutos = 1440;
+inteiro parada = 10;
+real disponibilidade = (minutos - parada) / minutos * 100;
+logico atingiu = disponibilidade >= 99;
+texto servico = "Banco de dados";
+mostrar servico;
+mostrar disponibilidade;
+se (atingiu) {
+    mostrar "Disponibilidade dentro da meta";
+} senao {
+    mostrar "Disponibilidade fora da meta";
+}
